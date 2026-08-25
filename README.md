@@ -51,7 +51,7 @@ ORDER BY patient_number DESC;
 ```
 
 #### Key Insights
-![What is the most common condition seen in patients admitted to our wards](<Screenshot 2026-08-24 164434.png>)
+![What is the most common condition seen in patients admitted to our wards](Data_visuals/Disease_prevalence.png)
 **Cancer was the most common medical condition found amongst patients in our ward, followed closely by Arthritis and Asthma.**
 
 ### 2. Variation in length of stay.
@@ -72,7 +72,7 @@ ORDER BY avg_days_spent DESC;
 ```
 
 #### Key Insights
-![Length of stay across various medical conditions](Data_visuals/Disease_prevalence.png)
+![Length of stay across various medical conditions](Data_visuals/Avg_days_on_admission.png)
 **Patients with Cancer spent the most number of days on admission.**
 
 ### 3. Assessment of risk amongst healthy patients. 
@@ -99,7 +99,7 @@ FROM healthy_patients;
 ```
 
 #### Key Insights
-![alt text](<Screenshot 2026-08-25 120116.png>)
+![alt text](Data_visuals/Risk_factors.png)
 **Excessive weight and family history are the commonest risk factors found among healthy patients.**
 
 ## Risk Stratification amongst healthy patients. 
@@ -151,7 +151,7 @@ ORDER BY
     patient_count;
 ```
 
-![alt text](<Screenshot 2026-08-25 155456.png>)
+![alt text](Data_visuals/Risk_stratification.png)
 
 ## Recommendations
 ### 1. Resource allocation
