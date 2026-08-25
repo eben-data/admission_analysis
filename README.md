@@ -72,7 +72,7 @@ ORDER BY avg_days_spent DESC;
 ```
 
 #### Key Insights
-![Length of stay across various medical conditions](<Screenshot 2026-08-24 165322-1.png>)
+![Length of stay across various medical conditions](Data_visuals/Disease_prevalence.png)
 **Patients with Cancer spent the most number of days on admission.**
 
 ### 3. Assessment of risk amongst healthy patients. 
