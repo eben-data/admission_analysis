@@ -185,6 +185,8 @@ Alternatively we could adopt a risk-based preventive approach:
 
 **High risk**
 * More intensive preventive intervention and follow-up.
+
+**Prevention represents the biggest opportunity for future cost optimization.Cancer for instance accounts for majority of our admitted patients, thus by adopting a radical preventive approach in the management of healthy patients who have identifiable risk factors outlined above, we can significantly reduce inpatient resource utilization and future avoidable prolonged hospital stay.**
 ### 4. Periodic and regular evaluation of length of stay especially for patients with chronic disease in order to identify potential gaps and lapses in the execution of the above mentioned strategies, thus enabling the hospital to efficiently utilize hospital resources and reduce cost burden on the hospital as well as patients. 
 ## Conclusion
 
